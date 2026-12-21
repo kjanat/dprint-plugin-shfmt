@@ -4,9 +4,9 @@
 "github:kjanat/kprint" = "latest"
 go = "latest"
 go-licenses = "2.0.1"
-golangci-lint = "2.15.0"
-goreleaser = "2.20.3"
-tinygo = "0.44.0"
+golangci-lint = "2.16.0"
+goreleaser = "2.20.6"
+tinygo = "0.45.0"
 
 [tool_alias]
 go-licenses = "go:github.com/google/go-licenses/v2"
